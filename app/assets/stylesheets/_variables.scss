@@ -1,0 +1,22 @@
+$black-text: #39393A;
+$orange-text: #FF8552;
+
+p {
+  color: $black-text;
+}
+
+.orange {
+  color: $orange-text;
+}
+
+.black-text {
+  color: $black-text;
+}
+
+.thin-text {
+  font-weight: 200;
+}
+
+.padding-8-left {
+  padding-left: 16px;
+}

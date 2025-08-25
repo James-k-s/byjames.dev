@@ -1,0 +1,156 @@
+.home-circle-1 {
+  position: absolute;     // take it out of flow
+  top: 10%;               // adjust as needed
+  left: 10%;              // adjust as needed
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;     // perfect circle
+  background-color: #297373;
+  z-index: -1;
+  opacity: 70%;   // behind other content in hero
+  pointer-events: none;   // won’t block clicks
+}
+.home-circle-2 {
+  position: absolute;     // take it out of flow
+  bottom: 15%;            // adjust as needed
+  right: 15%;             // adjust as needed
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;     // perfect circle
+  background-color: #297373;
+  z-index: -1;
+  opacity: 70%;        // behind other content in hero
+  pointer-events: none;   // won’t block clicks
+}
+.home-box-balls {
+  position: relative;
+  overflow: hidden;   // keep balls inside
+  max-height: 100vh ;
+}
+
+.physics-toggle {
+  position: fixed;    // keep it visible
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #FF8552;
+  background: white;
+  color: #FF8552;
+  cursor: pointer;
+}
+
+
+@media (max-width: 896px) {
+  .home-circle-3 {
+    width: 280px !important;
+    height: 260px !important;
+    top: -160px !important;               // adjust as needed
+    right: -80px !important;
+    border-radius: 50%;
+  }
+  .home-circle-2 {
+  display: none;
+}
+.home-circle-1 {
+  position: absolute;     // take it out of flow
+  top: 28%;               // adjust as needed
+  left: -160px;              // adjust as needed
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;     // perfect circle
+  background-color: #297373;
+  z-index: -1;
+  opacity: 70%;   // behind other content in hero
+  pointer-events: none;   // won’t block clicks
+}
+
+}
+
+.home-circle-3 {
+  position: absolute;     // take it out of flow
+  top: -80px;               // adjust as needed
+  right: -25px;              // adjust as needed
+  width: 300px;
+  height: 300px;
+  // perfect circle
+  border-radius: 50%;     // perfect circle
+  background-color: #297373;
+  opacity: 70%;
+  z-index: -1;            // behind other content in hero
+  pointer-events: none;   // won’t block clicks
+}
+
+.home-hero-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  width: 100%;
+  position: relative; // create stacking context
+  z-index: 0;         // allows child with z-index:-1 to sit behind
+}
+
+@media(max-width: 896px) {
+  .home-center-text {
+    width: 100% !important;
+    h1 {
+    font-size: 48px;
+
+    }
+    h2, h5  {
+      margin-top: 28px;
+    }
+  }
+  .i-am-james {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+  }
+}
+
+.home-center-text {
+  width: 60%;
+  text-align: center;
+  h1 {
+    font-size: 84px;
+  }
+  h2, h5  {
+    margin-top: 28px;
+  }
+}
+.i-am-james {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.hero-banner-buttons {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 36px;
+
+  .see-my-work {
+    padding: 10px 18px;
+    color: white;
+    background-color: #FF8552;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+
+  .home-get-in-touch {
+    padding: 10px 18px;
+    color: #FF8552;
+    border: solid 1px #FF8552;
+    background-color: white;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+}
+.mouse {
+  margin-top: 84px;
+}
